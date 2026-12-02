@@ -4,7 +4,7 @@ TweetSaver (Android package `com.twittersaver`) saves videos and screenshots fro
 
 TweetSaver is an independent application and is not affiliated with, endorsed by, or officially connected to X Corp. or Twitter. All trademarks belong to their respective owners.
 
-> **Before public release.** The developer must supply one remaining piece of information, marked `[PLACEHOLDER]` below: a publicly accessible URL where this policy is hosted. This document and the in-app screen are not a publicly hosted policy. Stores and users need a public URL, which does not exist yet.
+> **Publicly hosted.** This policy is publicly available at https://yiujin69.github.io/TweetSaver/PRIVACY_POLICY.html.
 
 ## 1. No account registration
 
@@ -71,4 +71,4 @@ This policy ships with the app and is updated when the app's data handling chang
 
 Developer contact: `hyembeeugene@gmail.com`
 
-Public privacy-policy URL: `[PLACEHOLDER — not yet published; must be supplied before public release]`
+Public privacy-policy URL: `https://yiujin69.github.io/TweetSaver/PRIVACY_POLICY.html`
