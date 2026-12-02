@@ -1,0 +1,20 @@
+# GitHub Pages configuration for the TweetSaver privacy policy.
+#
+# The published site is the policy page only. Build output is confined to
+# PRIVACY_POLICY.md; this repository intentionally contains no app source,
+# resources, build scripts, APKs or signing material.
+title: TweetSaver Privacy Policy
+description: Privacy policy for the TweetSaver Android application.
+
+exclude:
+  - src
+  - res
+  - tests
+  - tools
+  - keystore
+  - build.sh
+  - version.properties
+  - AndroidManifest.xml
+  - "*.apk"
+  - "*.idsig"
+  - ".env*"
